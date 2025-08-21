@@ -1,0 +1,69 @@
+[
+  {
+    "name": "blueorng Logo Tee",
+    "price": 24.99,
+    "image": "/blueorng-logo-tee.png",
+    "category": "Signature",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["White", "Navy Blue", "Orange"],
+    "featured": true,
+    "stock": 100,
+    "description": "Signature logo tee"
+  },
+  {
+    "name": "Geometric Pattern Tee",
+    "price": 27.99,
+    "image": "/blueorng-geometric-tee.png",
+    "category": "Artistic",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["White", "Light Blue", "Orange"],
+    "featured": true,
+    "stock": 50,
+    "description": "Geometric print"
+  },
+  {
+    "name": "Minimal blueorng Tee",
+    "price": 22.99,
+    "image": "/blueorng-minimal-tee.png",
+    "category": "Minimal",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": ["White", "Navy", "Light Gray"],
+    "featured": false,
+    "stock": 80,
+    "description": "Minimal design"
+  },
+  {
+    "name": "Artistic Gradient Tee",
+    "price": 29.99,
+    "image": "/blueorng-artistic-tee.png",
+    "category": "Artistic",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["White", "Black", "Navy"],
+    "featured": true,
+    "stock": 45,
+    "description": "Gradient artistic"
+  },
+  {
+    "name": "Urban Street Tee",
+    "price": 26.99,
+    "image": "/blueorng-urban-tee.png",
+    "category": "Urban",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": ["Black", "Navy", "Orange"],
+    "featured": false,
+    "stock": 70,
+    "description": "Urban style tee"
+  },
+  {
+    "name": "Vintage blueorng Tee",
+    "price": 27.99,
+    "image": "/blueorng-vintage-tee.png",
+    "category": "Vintage",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Cream", "Navy", "Rust Orange"],
+    "featured": true,
+    "stock": 55,
+    "description": "Vintage vibes"
+  }
+]
+
